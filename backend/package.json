@@ -1,0 +1,24 @@
+{
+  "name": "zona-cash-backend",
+  "version": "1.0.0",
+  "description": "Backend para Zona Cash",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "migrate:products": "node migrate-products.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "mysql2": "^3.27.0",
+    "xlsx": "^0.18.5"
+  }
+}
